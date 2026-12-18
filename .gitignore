@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# RoadSight - Project Specific Rules
+# ==========================================
+
+# Dataset files
+/data/**
+!/data/**/
+!/data/**/.gitkeep
+
+# Model weights and exported models
+/weights/**
+!/weights/.gitkeep
+
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+
+# Generated outputs
+/outputs/**
+!/outputs/**/
+!/outputs/**/.gitkeep
+
+# Operating system files
+.DS_Store
+Thumbs.db
