@@ -1,115 +1,119 @@
-# RoadSight — Traffic Object Detection & Video Analytics
+# Workplace Safety Monitoring
 
-An end-to-end Computer Vision project focused on traffic object detection and video analytics using Deep Learning.
+**Computer Vision-Based Workplace Safety & PPE Monitoring System**
 
-RoadSight aims to develop a complete object detection pipeline, covering dataset engineering, model fine-tuning, evaluation, video processing, and deployment.
+## 1. Project Overview
 
-## Project Objectives
+Workplace Safety Monitoring is a Computer Vision project designed to detect workers, identify Personal Protective Equipment (PPE), and analyze safety compliance in workplace environments using Deep Learning.
 
-- Detect and classify traffic objects in images and videos.
-- Build a reliable dataset preparation and validation pipeline.
-- Fine-tune YOLO models for traffic-related object detection.
-- Evaluate model performance using standard object detection metrics.
-- Develop video analytics capabilities.
-- Prepare the system for deployment.
+The project aims to develop an end-to-end Computer Vision pipeline rather than simply running a pretrained object detection model.
 
-## Technology Stack
+It covers the complete engineering workflow, including dataset auditing, annotation, data preparation, model training, evaluation, multi-object tracking, video analytics, and deployment.
 
-| Category | Technologies |
-|---|---|
-| Programming Language | Python |
-| Deep Learning | PyTorch |
-| Object Detection | Ultralytics YOLO |
-| Image & Video Processing | OpenCV |
-| Data Processing | NumPy, Pandas |
-| Visualization | Matplotlib, Seaborn |
-| Development Environment | VS Code |
-| GPU Training | Google Colab |
-| Version Control | Git & GitHub |
-| Deployment | Docker |
+## 2. Project Objectives
 
-## Dataset
+- Detect workers and relevant PPE equipment in workplace environments.
+- Identify safety equipment such as helmets and safety vests.
+- Analyze PPE compliance by associating detected equipment with individual workers.
+- Track workers across consecutive video frames.
+- Identify and record potential safety violations.
+- Generate structured safety analytics and reports.
+- Develop a reproducible and deployable Computer Vision application.
 
-BDD100K is currently being considered as the candidate dataset for this project.
+## 3. Technology Stack
 
-Dataset licensing, suitability, annotation quality, and class distribution will be audited before adoption.
+- Python
+- PyTorch
+- Ultralytics YOLO
+- OpenCV
+- NumPy
+- Pandas
+- Matplotlib
+- Git and GitHub
+- Docker
 
-## Project Pipeline
+## 4. Development Environment
 
-1. Dataset Research and Selection
-2. Data Exploration and Quality Assessment
-3. Data Cleaning and Annotation Validation
-4. Dataset Preparation
-5. YOLO Model Selection and Fine-Tuning
-6. Model Evaluation
-7. Image and Video Inference
-8. Traffic Video Analytics
-9. Deployment and Documentation
+- Operating System: Windows 11
+- IDE: Visual Studio Code
+- Python: 3.14
+- Virtual Environment: `.venv`
+- Local Development: CPU
+- Model Training: Google Colab GPU
 
-## Installation
+## 5. System Pipeline
 
-Clone the repository:
+1. Dataset Collection and Auditing
+2. Annotation and Data Preparation
+3. Object Detection Model Development
+4. Model Training and Fine-Tuning
+5. Model Evaluation and Error Analysis
+6. Multi-Object Tracking
+7. PPE Compliance Analysis
+8. Workplace Safety Event Detection
+9. Video Analytics and Reporting
+10. Deployment with Docker
 
-```bash
-git clone https://github.com/mreza-gh99/roadsight-traffic-detection.git
-cd roadsight-traffic-detection
-```
+## 6. Project Scope
 
-Create and activate a virtual environment:
+**Target Scenario:** Fixed-Camera Workplace Monitoring
 
-```bash
-python -m venv .venv
-source .venv/Scripts/activate
-```
+**Core Tasks:**
+- Object Detection
+- Multi-Object Tracking
+- PPE Detection
+- PPE Compliance Analysis
+- Safety Event Monitoring
 
-Install dependencies:
+The exact detection classes and dataset will be determined after dataset research and annotation analysis.
 
-```bash
-python -m pip install -r requirements.txt
-```
+## 7. Dataset
 
-Note: The current requirements file reflects the local CPU-based development environment. GPU training dependencies may differ.
+**Status: Not Selected**
 
-## Project Structure
+Potential datasets will be evaluated based on:
 
-The repository structure is being developed and will be documented as the implementation progresses.
+- Annotation quality
+- Class coverage
+- Image and video diversity
+- License and usage restrictions
+- Suitability for fixed-camera monitoring
+- Compatibility with YOLO training
 
-## Model Training
+No dataset is considered finalized at this stage.
 
-YOLO-based model training and fine-tuning are planned for subsequent development stages.
+## 8. Model Development
 
-## Evaluation
+The project will use the Ultralytics YOLO framework with PyTorch.
 
-Model performance will be assessed using appropriate object detection metrics, including:
+The development process will include:
 
-- Precision
-- Recall
-- mAP@50
-- mAP@50-95
+- Pretrained model evaluation
+- Dataset-specific fine-tuning
+- Detection performance evaluation
+- Error analysis
+- Model improvement
 
-## Video Analytics
+## 9. Video Analytics
 
-Future development will include video processing, object tracking, and traffic-related analytics.
+The video processing pipeline will use OpenCV and object tracking methods to:
 
-## Deployment
+- Process workplace video streams
+- Detect and track workers
+- Analyze PPE compliance
+- Identify potential safety violations
+- Generate safety statistics and reports
 
-Docker-based deployment is planned for a later development stage.
+## 10. Deployment
 
-## Development Roadmap
+Docker will be used to package the application and its dependencies into a reproducible deployment environment.
 
-- [x] Repository and development environment setup
-- [x] Core dependency installation
-- [x] YOLO architecture initialization test
-- [ ] Dataset research and licensing audit
-- [ ] Dataset preparation and validation
-- [ ] Model training and fine-tuning
-- [ ] Model evaluation
-- [ ] Video inference and analytics
-- [ ] Object tracking
-- [ ] Docker deployment
+## 11. Repository Structure
 
-## License
+The repository will evolve as the project develops. Dataset files, trained weights, and generated outputs will be managed separately from source code.
 
-This project is intended to be released under the MIT License.
+## 12. License
 
-The license applies to original project code. Dataset and third-party model licenses remain subject to their respective terms.
+The original source code of this project is licensed under the MIT License.
+
+Third-party datasets, pretrained models, and external resources remain subject to their respective licenses and usage conditions.
